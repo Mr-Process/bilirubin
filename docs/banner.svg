@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="bilirubin — Unified diff of two snapshots.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1204"/>
+      <stop offset="1" stop-color="#2e2008"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="220" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <g fill="none" stroke="#fbbf24" opacity=".28" stroke-width="2"><rect x="760" y="0" width="26" height="26" transform="rotate(45 773 13)"/><rect x="790" y="22" width="26" height="26" transform="rotate(45 803 35)"/><rect x="820" y="44" width="26" height="26" transform="rotate(45 833 57)"/><rect x="850" y="66" width="26" height="26" transform="rotate(45 863 79)"/><rect x="880" y="88" width="26" height="26" transform="rotate(45 893 101)"/><rect x="910" y="110" width="26" height="26" transform="rotate(45 923 123)"/><rect x="940" y="132" width="26" height="26" transform="rotate(45 953 145)"/><rect x="970" y="154" width="26" height="26" transform="rotate(45 983 167)"/><rect x="1000" y="176" width="26" height="26" transform="rotate(45 1013 189)"/><rect x="1030" y="198" width="26" height="26" transform="rotate(45 1043 211)"/><rect x="1060" y="220" width="26" height="26" transform="rotate(45 1073 233)"/><rect x="1090" y="242" width="26" height="26" transform="rotate(45 1103 255)"/><rect x="1120" y="264" width="26" height="26" transform="rotate(45 1133 277)"/><rect x="1150" y="286" width="26" height="26" transform="rotate(45 1163 299)"/></g>
+    <g transform="translate(48,54) scale(1.0)">
+      <rect width="112" height="112" rx="26" fill="#1a1204"/>
+      <rect x="2" y="2" width="108" height="108" rx="24" fill="none" stroke="#fbbf24" stroke-width="2" opacity=".35"/>
+      <rect x="22" y="28" width="40" height="26" rx="5" fill="none" stroke="#fbbf24" stroke-width="5"/><rect x="42" y="52" width="40" height="26" rx="5" fill="#fbbf24" opacity=".8"/>
+    </g>
+    <text x="196" y="112" fill="#ffffff" font-size="66" font-weight="700" font-family="Menlo, Monaco, Consolas, monospace">bilirubin</text>
+    <text x="200" y="158" fill="#fef3c7" font-size="22" font-family="-apple-system, Helvetica, Arial, sans-serif">Unified diff of two snapshots.</text>
+    <text x="200" y="190" fill="#fbbf24" font-size="13" font-family="Menlo, Monaco, Consolas, monospace" letter-spacing="2">BLOOD 0.0.26 · MIT · v0.1.0</text>
+  </g>
+</svg>

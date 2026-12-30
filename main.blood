@@ -1,0 +1,41 @@
+// Copyright (c) 2026 NovaTerra Ventures LLC
+// SPDX-License-Identifier: MIT
+
+namespace blood_snapdiff
+
+/// Unified diff of two snapshot texts (table\0row\0checksum lines).
+pub fn snapshot_diff(before: str, after: str) -> str {
+    diff.format_unified(before, after, "before", "after", 3).to_str() ?? ""
+}
+
+pub fn main() fails { std.sys.IoError, std.Malformed } {
+    provide { std.sys.Host } {
+        let args = std.os.args()
+        if args.len() < 2 {
+            std.sys.Stdio.write_out("usage: snapdiff BEFORE.snap AFTER.snap\n")?
+            return
+        }
+        let a = std.sys.Fs.read_text(args[0])?
+        let b = std.sys.Fs.read_text(args[1])?
+        let p = snapshot_diff(a, b)
+        if p.len() == 0 {
+            std.sys.Stdio.write_out("snapshots match\n")?
+        } else {
+            std.sys.Stdio.write_out("${p}\n")?
+        }
+    }
+}
+
+test "a changed checksum shows in the diff" {
+    let a = "users|1|aaa\nusers|2|bbb\n"
+    let b = "users|1|aaa\nusers|2|ccc\n"
+    let p = snapshot_diff(a, b)
+    assert p.contains("--- before")
+    assert p.contains("-users|2|bbb")
+    assert p.contains("+users|2|ccc")
+}
+
+test "equal snapshots give an empty diff" {
+    let a = "users|1|aaa\n"
+    assert snapshot_diff(a, a).len() == 0
+}
